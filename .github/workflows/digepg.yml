@@ -3,7 +3,7 @@ name: Dig ?it lba EPG
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */23 * * *"
+    - cron: "0 */4 * * *"
 
 permissions:
   contents: write
