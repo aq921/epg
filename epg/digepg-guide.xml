@@ -179297,7 +179297,7 @@ Në këto dy dekada plus, hitet më të suksesshme nga artistët e atyre dhe kë
         <title lang="">Getafe-Valencia</title>
         <sub-title lang="">La Liga</sub-title>
         <category lang="">Sport        </category>
-        <desc lang="">Kampionati spanjoll, sezoni 2026-2027. Sfide e vlefshme per javen e 15-te, nga stadiumi ”Coliseum Alfonso Perez” ne Getafe. Komenti: Blendi Resnja.</desc>
+        <desc lang="">Kampionati spanjoll, sezoni 2026-2027. Sfide e vlefshme per javen e 15-te, nga stadiumi ”Coliseum Alfonso Perez” ne Getafe. Komenti: Florian Alla.</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13368401/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -232219,21 +232219,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="81299" id="13361929" start="20261207134400 +0100" stop="20261207135100 +0100">
-        <title lang="">Beautiful</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">Serial        </category>
-        <desc lang="">La famiglia Forrester dirige la propria prestigiosa maison a Los Angeles, ma dietro il lusso e le passerelle si celano tradimenti e colpi di scena.</desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13361929/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres><genre>Dramë</genre><genre>Romancë</genre></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits><actor>Katherine Katherine</actor><actor>Ronn Ronn</actor><actor>John John</actor><actor>Susan Susan</actor><actor>Hunter Hunter</actor><actor>Jacqueline Jacqueline</actor><actor>Scott Scott</actor><actor>Thorsten Thorsten</actor><director>Michael Michael</director><director>Cynthia Cynthia</director><writer>Bradley Bradley</writer><writer>William William</writer></credits>
-    </programme>
-    <programme channel="81299" id="13361932" start="20261207135100 +0100" stop="20261207142200 +0100">
+    <programme channel="81299" id="13361932" start="20261207134400 +0100" stop="20261207142400 +0100">
         <title lang="">Beautiful</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -232247,7 +232233,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
             0        </is_adult>
         <credits><actor>Katherine Katherine</actor><actor>Ronn Ronn</actor><actor>John John</actor><actor>Susan Susan</actor><actor>Hunter Hunter</actor><actor>Jacqueline Jacqueline</actor><actor>Scott Scott</actor><actor>Thorsten Thorsten</actor><director>Michael Michael</director><director>Cynthia Cynthia</director><writer>Bradley Bradley</writer><writer>William William</writer></credits>
     </programme>
-    <programme channel="81299" id="13420443" start="20261207142200 +0100" stop="20261207145500 +0100">
+    <programme channel="81299" id="13420443" start="20261207142400 +0100" stop="20261207143900 +0100">
         <title lang="">Beautiful</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -232261,7 +232247,21 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
             0        </is_adult>
         <credits><actor>Katherine Katherine</actor><actor>Ronn Ronn</actor><actor>John John</actor><actor>Susan Susan</actor><actor>Hunter Hunter</actor><actor>Jacqueline Jacqueline</actor><actor>Scott Scott</actor><actor>Thorsten Thorsten</actor><director>Michael Michael</director><director>Cynthia Cynthia</director><writer>Bradley Bradley</writer><writer>William William</writer></credits>
     </programme>
-    <programme channel="81299" id="13361935" start="20261207145500 +0100" stop="20261207155400 +0100">
+    <programme channel="81299" id="13426091" start="20261207143900 +0100" stop="20261207145400 +0100">
+        <title lang="">Generico 2026</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Generico 2026</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13426091/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="81299" id="13361935" start="20261207145400 +0100" stop="20261207155500 +0100">
         <title lang="">Forbidden Fruit</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -232275,7 +232275,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
             0        </is_adult>
         <credits><actor>Sevval Sevval</actor><actor>Eda Eda</actor><actor>Baris Baris</actor><actor>Vildan Vildan</actor><actor>Serkan Serkan</actor><actor>Melisa Melisa</actor><actor>Safak Safak</actor><actor>Bahtiyar Bahtiyar</actor><director>Neslihan Neslihan</director><director>Ece Ece</director><writer>Melis Melis</writer><writer>Zeynep Zeynep</writer></credits>
     </programme>
-    <programme channel="81299" id="13361938" start="20261207155400 +0100" stop="20261207164500 +0100">
+    <programme channel="81299" id="13361938" start="20261207155500 +0100" stop="20261207164500 +0100">
         <title lang="">Tutto per la mia famiglia</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -232289,7 +232289,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
             0        </is_adult>
         <credits><actor>Celil Celil</actor><actor>Cuneyt Cuneyt</actor><actor>Yigit Yigit</actor><actor>Simge Simge</actor><actor>Aylin Aylin</actor><actor>Turhan Turhan</actor><actor>Melis Melis</actor><actor>Lizge Lizge</actor><director>Serkan Serkan</director><director>Nese Nese</director><writer>Gül Gül</writer><writer>Mert Mert</writer></credits>
     </programme>
-    <programme channel="81299" id="13361941" start="20261207164500 +0100" stop="20261207184200 +0100">
+    <programme channel="81299" id="13361941" start="20261207164500 +0100" stop="20261207184300 +0100">
         <title lang="">Dentro La Notizia</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -232303,7 +232303,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
             0        </is_adult>
         <credits><actor>Gianluigi Gianluigi</actor><director>Davide Davide</director></credits>
     </programme>
-    <programme channel="81299" id="13361944" start="20261207184200 +0100" stop="20261207193800 +0100">
+    <programme channel="81299" id="13361944" start="20261207184300 +0100" stop="20261207193800 +0100">
         <title lang="">Ok il prezzo e’ giusto!</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -232401,7 +232401,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
             0        </is_adult>
         <credits><actor>Mike Mike</actor><actor>Ludovico Ludovico</actor><actor>Davide Davide</actor><actor>Alvise Alvise</actor><actor>Paola Paola</actor><actor>Miriana Miriana</actor><actor>Illy Illy</actor><actor>Nancy Nancy</actor><director>Mario Mario</director><director>Franco Franco</director></credits>
     </programme>
-    <programme channel="81299" id="13361965" start="20261207212000 +0100" stop="20261207232000 +0100">
+    <programme channel="81299" id="13361965" start="20261207212000 +0100" stop="20261208043200 +0100">
         <title lang="">This is me</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -232415,19 +232415,19 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
             0        </is_adult>
         <credits><actor>Silvia Silvia</actor><director>Andrea Andrea</director></credits>
     </programme>
-    <programme channel="81299" id="13371149" start="20261208060000 +0100" stop="20261208061500 +0100">
-        <title lang="">Prima pagina TG5</title>
+    <programme channel="81299" id="13426094" start="20261208043200 +0100" stop="20261208061500 +0100">
+        <title lang="">SQUADRA ANTIMAFIA</title>
         <sub-title lang=""></sub-title>
-        <category lang="">Info        </category>
-        <desc lang="">Prima edizione quotidiana del notiziario televisivo a cura della redazione giornalistica di Canale 5.</desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13371149/instance_id/1"></icon>
+        <category lang="">Serial        </category>
+        <desc lang="">La lotta contro Crisalide ha spinto Domenico Calcaterra a fare scelte difficili e pericolose. La sua ossessione lo porta ad avvicinarsi al clan Ragno.</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13426094/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
         <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres></genres>
+        <genres><genre>Detektiv</genre></genres>
         <is_adult>
             0        </is_adult>
-        <credits></credits>
+        <credits><actor>Giulia Giulia</actor><actor>Paolo Paolo</actor><actor>Giordano Giordano</actor><actor>Marco Marco</actor><actor>Dino Dino</actor><actor>Simona Simona</actor><actor>Francesco Francesco</actor><actor>Bruno Bruno</actor><director>Kristoph Kristoph</director><director>Beniamino Beniamino</director><writer>Stefano Stefano</writer><writer>Leonardo Leonardo</writer></credits>
     </programme>
     <programme channel="81299" id="13371152" start="20261208061500 +0100" stop="20261208063000 +0100">
         <title lang="">Prima pagina TG5</title>
@@ -236535,7 +236535,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">TG2 Achab Libri</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
-        <desc lang="">Le novità in libreria, le classifiche e le segnalazioni per una buona lettura: ospite ogni settimana un autore. Direttore Antonio Preziosi Vicedirettore Maria Antonietta Spadorcia A cura di Carola Carulli</desc>
+        <desc lang="">Le novità in libreria ,le classifiche e le segnalazioni per una buona lettura: ospite ogni settimana un autore. Direttore Antonio Preziosi Vicedirettore Maria Antonietta Spadorcia A cura di Carola Carulli</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13351394/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -236591,7 +236591,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">Piloti</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
-        <desc lang="">Il commendator Aurelio è il titolare della compagnia aerea low-cost ”Piccione AirLines”. Sull’aereo e nella cabina di pilotaggio, può accadere di tutto</desc>
+        <desc lang="">Il commendator Aurelio è il titolare della compagnia aerea low-cost ”Piccione AirLines”. Sull’aereo e nella cabina di pilotaggio, può accadere di tutto.</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13359172/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -236675,7 +236675,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">TG2 Achab Libri</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
-        <desc lang="">Le novità in libreria, le classifiche e le segnalazioni per una buona lettura: ospite ogni settimana un autore. Direttore Antonio Preziosi Vicedirettore Maria Antonietta Spadorcia A cura di Carola Carulli</desc>
+        <desc lang="">Le novità in libreria ,le classifiche e le segnalazioni per una buona lettura: ospite ogni settimana un autore. Direttore Antonio Preziosi Vicedirettore Maria Antonietta Spadorcia A cura di Carola Carulli</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13359190/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -237011,7 +237011,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">Radio2 Social Club</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
-        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13361797/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -237067,7 +237067,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">Radio2 Social Club</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
-        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13361809/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -237557,7 +237557,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">Piloti</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
-        <desc lang="">Il commendator Aurelio è il titolare della compagnia aerea low-cost ”Piccione AirLines”. Sull’aereo e nella cabina di pilotaggio, può accadere di tutto</desc>
+        <desc lang="">Il commendator Aurelio è il titolare della compagnia aerea low-cost ”Piccione AirLines”. Sull’aereo e nella cabina di pilotaggio, può accadere di tutto.</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13371056/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -237599,7 +237599,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">Radio2 Social Club</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
-        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13371065/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -237655,7 +237655,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">Radio2 Social Club</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
-        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13371077/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -238089,7 +238089,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">Piloti</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
-        <desc lang="">Il commendator Aurelio è il titolare della compagnia aerea low-cost ”Piccione AirLines”. Sull’aereo e nella cabina di pilotaggio, può accadere di tutto</desc>
+        <desc lang="">Il commendator Aurelio è il titolare della compagnia aerea low-cost ”Piccione AirLines”. Sull’aereo e nella cabina di pilotaggio, può accadere di tutto.</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13385639/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -238131,7 +238131,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">Radio2 Social Club</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
-        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13385648/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -238187,7 +238187,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">Radio2 Social Club</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
-        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+        <desc lang="">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13385660/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -241897,7 +241897,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">Domenica In</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
-        <desc lang="">Mara Venier, la ”signora della domenica”, accoglie i protagonisti dell’attualità, i grandi nomi e i nuovi talenti dello spettacolo, per una domenica pomeriggio piena di allegria, ospiti, interviste, musica e storie di vita.</desc>
+        <desc lang="">Mara Venier, la ”signora della domenica”, accoglie i protagonisti dell’attualità, i grandi nomi e i nuovi talenti dello spettacolo, per una domenica pomeriggio piena di allegria, ospiti, interviste, musica e storie di vita. Ospiti della puntata: Ornella Muti, Loretta Goggi con la regista Antonia Liskova, Simona Ventura e Giovanni Terzi, Marco Masini,Gabriele Cirilli insieme al figlio Mattia. Per lo spazio dedicato all’attualità, Mara Venier e Tommaso Cerno commentano gli ultimi sviluppi del caso Garlasco insieme a Bruno Vespa, Rita Cavallaro, Ilenia Petracalvina e al magistrato Annalisa Imparato.</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13351354/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -241939,7 +241939,7 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <title lang="">Da noi...a ruota libera</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
-        <desc lang="">Francesca Fialdini racconta la vita artistica e privata di personaggi celebri e non che hanno saputo imprimere un ”giro di ruota” originale e positivo alla propria vita e a quella degli altri compiendo scelte coraggiose e anticonvenzionali. Un percorso di emozioni, ricordi, riflessioni, momenti d’ironia e leggerezza.</desc>
+        <desc lang="">Francesca Fialdini racconta la vita artistica e privata di personaggi celebri e non che hanno saputo imprimere un ”giro di ruota” originale e positivo alla propria vita e a quella degli altri compiendo scelte coraggiose e anticonvenzionali. Un percorso di emozioni, ricordi, riflessioni, momenti d’ironia e leggerezza. Tra gli ospiti: Ivan Zazzaroni, Flavio Insinna, Nanni Moretti e Jasmine Trinca.</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13351363/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -253449,6 +253449,1686 @@ Nel frattempo, la squadra, nel bel mezzo di una tempesta che ha lasciato quasi t
         <category lang="">        </category>
         <desc lang=""></desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13361611/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425355" start="20261207070000 +0100" stop="20261207070300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425355/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425358" start="20261207070300 +0100" stop="20261207080000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425358/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425361" start="20261207080000 +0100" stop="20261207080300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425361/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425364" start="20261207080300 +0100" stop="20261207090000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425364/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425367" start="20261207090000 +0100" stop="20261207090300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425367/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425370" start="20261207090300 +0100" stop="20261207100000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425370/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425373" start="20261207100000 +0100" stop="20261207100300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425373/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425376" start="20261207100300 +0100" stop="20261207110000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425376/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425379" start="20261207110000 +0100" stop="20261207110300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425379/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425382" start="20261207110300 +0100" stop="20261207120000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425382/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425385" start="20261207120000 +0100" stop="20261207120300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425385/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425388" start="20261207120300 +0100" stop="20261207130000 +0100">
+        <title lang="">Artist of the day</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425388/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425391" start="20261207130000 +0100" stop="20261207130300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425391/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425394" start="20261207130300 +0100" stop="20261207140000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425394/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425397" start="20261207140000 +0100" stop="20261207140300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425397/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425400" start="20261207140300 +0100" stop="20261207150000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425400/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425403" start="20261207150000 +0100" stop="20261207150300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425403/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425406" start="20261207150300 +0100" stop="20261207160000 +0100">
+        <title lang="">Next</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425406/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425409" start="20261207160000 +0100" stop="20261207160300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425409/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425412" start="20261207160300 +0100" stop="20261207170000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425412/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425415" start="20261207170000 +0100" stop="20261207170300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425415/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425418" start="20261207170300 +0100" stop="20261207180000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425418/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425421" start="20261207180000 +0100" stop="20261207180300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425421/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425424" start="20261207180300 +0100" stop="20261207183000 +0100">
+        <title lang="">Artist of the day</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425424/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425427" start="20261207183000 +0100" stop="20261207190000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425427/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425430" start="20261207190000 +0100" stop="20261207190300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425430/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425433" start="20261207190300 +0100" stop="20261207200000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425433/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425436" start="20261207200000 +0100" stop="20261207200300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425436/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425439" start="20261207200300 +0100" stop="20261207210000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425439/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425442" start="20261207210000 +0100" stop="20261207210300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425442/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425445" start="20261207210300 +0100" stop="20261207220000 +0100">
+        <title lang="">Next</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425445/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425448" start="20261207220000 +0100" stop="20261207220300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425448/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425451" start="20261207220300 +0100" stop="20261207230000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425451/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425454" start="20261207230000 +0100" stop="20261207230300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425454/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425457" start="20261207230300 +0100" stop="20261208000000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425457/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425460" start="20261208000000 +0100" stop="20261208000300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425460/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425463" start="20261208000300 +0100" stop="20261208003000 +0100">
+        <title lang="">Artist of the day</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425463/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425466" start="20261208003000 +0100" stop="20261208010000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425466/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425469" start="20261208010000 +0100" stop="20261208010300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425469/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425472" start="20261208010300 +0100" stop="20261208060000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425472/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425475" start="20261208060000 +0100" stop="20261208063000 +0100">
+        <title lang="">Artist of the day</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425475/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425478" start="20261208063000 +0100" stop="20261208070000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425478/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425481" start="20261208070000 +0100" stop="20261208070300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425481/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425484" start="20261208070300 +0100" stop="20261208080000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425484/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425487" start="20261208080000 +0100" stop="20261208080300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425487/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425490" start="20261208080300 +0100" stop="20261208090000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425490/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425493" start="20261208090000 +0100" stop="20261208090300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425493/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425496" start="20261208090300 +0100" stop="20261208100000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425496/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425499" start="20261208100000 +0100" stop="20261208100300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425499/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425502" start="20261208100300 +0100" stop="20261208110000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425502/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425505" start="20261208110000 +0100" stop="20261208110300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425505/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425508" start="20261208110300 +0100" stop="20261208120000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425508/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425511" start="20261208120000 +0100" stop="20261208120300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425511/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425514" start="20261208120300 +0100" stop="20261208130000 +0100">
+        <title lang="">Artist of the day</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425514/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425517" start="20261208130000 +0100" stop="20261208130300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425517/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425520" start="20261208130300 +0100" stop="20261208140000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425520/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425523" start="20261208140000 +0100" stop="20261208140300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425523/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425526" start="20261208140300 +0100" stop="20261208150000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425526/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425529" start="20261208150000 +0100" stop="20261208150300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425529/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425532" start="20261208150300 +0100" stop="20261208160000 +0100">
+        <title lang="">Next</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425532/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425535" start="20261208160000 +0100" stop="20261208160300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425535/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425538" start="20261208160300 +0100" stop="20261208170000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425538/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425541" start="20261208170000 +0100" stop="20261208170300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425541/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425544" start="20261208170300 +0100" stop="20261208180000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425544/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425547" start="20261208180000 +0100" stop="20261208180300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425547/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425550" start="20261208180300 +0100" stop="20261208183000 +0100">
+        <title lang="">Artist of the day</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425550/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425553" start="20261208183000 +0100" stop="20261208190000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425553/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425556" start="20261208190000 +0100" stop="20261208190300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425556/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425559" start="20261208190300 +0100" stop="20261208200000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425559/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425562" start="20261208200000 +0100" stop="20261208200300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425562/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425565" start="20261208200300 +0100" stop="20261208210000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425565/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425568" start="20261208210000 +0100" stop="20261208210300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425568/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425571" start="20261208210300 +0100" stop="20261208220000 +0100">
+        <title lang="">Next</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425571/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425574" start="20261208220000 +0100" stop="20261208220300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425574/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425577" start="20261208220300 +0100" stop="20261208230000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425577/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425580" start="20261208230000 +0100" stop="20261208230300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425580/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425583" start="20261208230300 +0100" stop="20261209000000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425583/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425586" start="20261209000000 +0100" stop="20261209000300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425586/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425589" start="20261209000300 +0100" stop="20261209003000 +0100">
+        <title lang="">Artist of the day</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425589/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425592" start="20261209003000 +0100" stop="20261209010000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425592/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425595" start="20261209010000 +0100" stop="20261209010300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425595/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425598" start="20261209010300 +0100" stop="20261209060000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425598/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425601" start="20261209060000 +0100" stop="20261209063000 +0100">
+        <title lang="">Artist of the day</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425601/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425604" start="20261209063000 +0100" stop="20261209070000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425604/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425607" start="20261209070000 +0100" stop="20261209070300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425607/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425610" start="20261209070300 +0100" stop="20261209080000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425610/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425613" start="20261209080000 +0100" stop="20261209080300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425613/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425616" start="20261209080300 +0100" stop="20261209090000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425616/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425619" start="20261209090000 +0100" stop="20261209090300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425619/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425622" start="20261209090300 +0100" stop="20261209100000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425622/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425625" start="20261209100000 +0100" stop="20261209100300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425625/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425628" start="20261209100300 +0100" stop="20261209110000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425628/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425631" start="20261209110000 +0100" stop="20261209110300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425631/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425634" start="20261209110300 +0100" stop="20261209120000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425634/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425637" start="20261209120000 +0100" stop="20261209120300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425637/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425640" start="20261209120300 +0100" stop="20261209130000 +0100">
+        <title lang="">Artist of the day</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425640/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425643" start="20261209130000 +0100" stop="20261209130300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425643/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425646" start="20261209130300 +0100" stop="20261209140000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425646/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425649" start="20261209140000 +0100" stop="20261209140300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425649/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425652" start="20261209140300 +0100" stop="20261209150000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425652/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425655" start="20261209150000 +0100" stop="20261209150300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425655/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425658" start="20261209150300 +0100" stop="20261209160000 +0100">
+        <title lang="">Next</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425658/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425661" start="20261209160000 +0100" stop="20261209160300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425661/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425664" start="20261209160300 +0100" stop="20261209170000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425664/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425667" start="20261209170000 +0100" stop="20261209170300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425667/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425670" start="20261209170300 +0100" stop="20261209180000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425670/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425673" start="20261209180000 +0100" stop="20261209180300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425673/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425676" start="20261209180300 +0100" stop="20261209183000 +0100">
+        <title lang="">Artist of the day</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425676/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425679" start="20261209183000 +0100" stop="20261209190000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425679/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425682" start="20261209190000 +0100" stop="20261209190300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425682/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425685" start="20261209190300 +0100" stop="20261209193000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425685/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425688" start="20261209193000 +0100" stop="20261209200000 +0100">
+        <title lang="">Toplista - TOP 20 ZICO TV</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425688/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425691" start="20261209200000 +0100" stop="20261209200300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425691/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425694" start="20261209200300 +0100" stop="20261209210000 +0100">
+        <title lang="">Toplista - TOP 20 ZICO TV</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425694/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425697" start="20261209210000 +0100" stop="20261209210300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425697/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425700" start="20261209210300 +0100" stop="20261209220000 +0100">
+        <title lang="">Next</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425700/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425703" start="20261209220000 +0100" stop="20261209220300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425703/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425706" start="20261209220300 +0100" stop="20261209230000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425706/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Muzikë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425709" start="20261209230000 +0100" stop="20261209230300 +0100">
+        <title lang="">Reklama</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Reklama...</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425709/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="32316" id="13425712" start="20261209230300 +0100" stop="20261210000000 +0100">
+        <title lang="">Muzike</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13425712/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
         <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
@@ -292071,7 +293751,21 @@ Ai është i bindur se do ta përballojë lehtësisht ndeshjen me shahistët ven
             0        </is_adult>
         <credits><actor>Ilir Ilir</actor><actor>Ema Ema</actor><actor>Darling Darling</actor><actor>Pranvera Pranvera</actor><actor>Pavlina Pavlina</actor><actor>Rikard Rikard</actor><actor>Muhamet Muhamet</actor><actor>Ina Ina</actor><director>Piro Piro</director></credits>
     </programme>
-    <programme channel="12930" id="13420224" start="20261209045000 +0100" stop="20261209062800 +0100">
+    <programme channel="12930" id="13426096" start="20261209045000 +0100" stop="20261209054500 +0100">
+        <title lang="">Lundrimi i parë</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">Film        </category>
+        <desc lang="">Në ekuipazhin e anijes ”Shqiponja” ka kohë që zien debati për gjetjen dhe studimin e zonave të gjuetisë së peshkut. Mes debateve fillon punën Petriti, një oficer i ri marine. Ai përkrah kapiten Borakun që ngulmon në futjen e metodave të reja për kapjen e peshkut.</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13426096/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Dramë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits><actor>Stavri Stavri</actor><actor>Ndrek Ndrek</actor><actor>Vangjel Vangjel</actor><actor>Kristaq Kristaq</actor><actor>Mina Mina</actor><actor>Arben Arben</actor><actor>Ketrin Ketrin</actor><actor>Lida Lida</actor><director>Hysen Hysen</director><writer>Shefqet Shefqet</writer></credits>
+    </programme>
+    <programme channel="12930" id="13420224" start="20261209054500 +0100" stop="20261209072300 +0100">
         <title lang="">Open Festival on Tour: Argentina Folk and Tango</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -387461,26 +389155,12 @@ Analizë, debat, opinione, reagime, personazhe të njohur të botës së sporti,
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="11181" id="13377424" start="20261206140000 +0100" stop="20261206153000 +0100">
+    <programme channel="11181" id="13377424" start="20261206140000 +0100" stop="20261206160000 +0100">
         <title lang="">Euronews Weekend</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
         <desc lang="">Program informativ i fundjavës në Euronews Albania drejtuar nga Alba Xhani.</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13377424/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits></credits>
-    </programme>
-    <programme channel="11181" id="13377427" start="20261206153000 +0100" stop="20261206160000 +0100">
-        <title lang="">Rolling News</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">Info        </category>
-        <desc lang="">Lajmet e mëngjesit në Euronews Albania</desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13377427/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
         <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
@@ -389618,7 +391298,7 @@ të konsideruar të zhdukur prej kohësh, kthehen në mënyrë misterioze në To
             0        </is_adult>
         <credits><actor>Diane Diane</actor><actor>Jane Jane</actor><actor>Candice Candice</actor><actor>Mary Mary</actor><actor>Andy Andy</actor><actor>Don Don</actor><actor>Craig Craig</actor><actor>Giancarlo Giancarlo</actor><director>Bill Bill</director><writer>Bill Bill</writer><writer>Erin Erin</writer></credits>
     </programme>
-    <programme channel="9414" id="13400266" start="20261207050400 +0100" stop="20261207070000 +0100">
+    <programme channel="9414" id="13400266" start="20261207050400 +0100" stop="20261207065900 +0100">
         <title lang="">Në botën e ëndrrave</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -389632,7 +391312,7 @@ të konsideruar të zhdukur prej kohësh, kthehen në mënyrë misterioze në To
             0        </is_adult>
         <credits><actor>Jason Jason</actor><actor>Marlow Marlow</actor><actor>Chris Chris</actor><actor>Kyle Kyle</actor><director>Francis Francis</director><writer>David David</writer><writer>Michael Michael</writer><actor>Cameron Cameron</actor><actor>Antonio Antonio</actor><actor>Weruche Weruche</actor><actor>India India</actor></credits>
     </programme>
-    <programme channel="9414" id="13409550" start="20261207070000 +0100" stop="20261207084500 +0100">
+    <programme channel="9414" id="13409550" start="20261207065900 +0100" stop="20261207084500 +0100">
         <title lang="">Selia Sekrete</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -389786,7 +391466,7 @@ të konsideruar të zhdukur prej kohësh, kthehen në mënyrë misterioze në To
             0        </is_adult>
         <credits><actor>Léa Léa</actor><actor>George George</actor><actor>Guslagie Guslagie</actor><actor>Elina Elina</actor><director>Bertrand Bertrand</director><actor>Dasha Dasha</actor><actor>Martin Martin</actor><actor>Marta Marta</actor><actor>Julia Julia</actor><writer>Bertrand Bertrand</writer><writer>Benjamin Benjamin</writer></credits>
     </programme>
-    <programme channel="9414" id="13409583" start="20261208043000 +0100" stop="20261208060300 +0100">
+    <programme channel="9414" id="13409583" start="20261208043000 +0100" stop="20261208061000 +0100">
         <title lang="">Shoqëria sekrete e trashëgimtarëve te dytë</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -389799,6 +391479,20 @@ të konsideruar të zhdukur prej kohësh, kthehen në mënyrë misterioze në To
         <is_adult>
             0        </is_adult>
         <credits><actor>Peyton Peyton</actor><actor>Niles Niles</actor><actor>Isabella Isabella</actor><actor>Noah Noah</actor><actor>Ashley Ashley</actor><actor>Sam Sam</actor><director>Anna Anna</director><writer>Alex Alex</writer><actor>Olivia Olivia</actor><actor>Faly Faly</actor><writer>Andrew Andrew</writer></credits>
+    </programme>
+    <programme channel="9414" id="13426099" start="20261208061000 +0100" stop="20261208075300 +0100">
+        <title lang="">Për djemtë që kam dashur: E jotja përgjithmonë</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">Film        </category>
+        <desc lang="">Lana Condor, Noah Centineo. Gjithçka nisi me një letër dashurie dhe më pas vazhdoi me një romancë të re. Po tani, çfarë rezervon e ardhmja për Lara Jean dhe Peter?</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13426099/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Romancë</genre><genre>Komedi</genre><genre>Dramë</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits><actor>Jenny Jenny</actor><actor>Lana Lana</actor><actor>Noah Noah</actor><actor>Janel Janel</actor><actor>Anna Anna</actor><actor>Ross Ross</actor><actor>Madeleine Madeleine</actor><director>Michael Michael</director><actor>Emilija Emilija</actor><writer>Katie Katie</writer><writer>Maxwell Maxwell</writer></credits>
     </programme>
     <programme channel="9328" id="13305547" start="20261129030000 +0100" stop="20261129042500 +0100">
         <title lang="">Lojtari më i mirë</title>
@@ -520782,7 +522476,7 @@ Storm duhet medoemos të shpëtoje babanë nga vdekja...</desc>
             0        </is_adult>
         <credits><actor>Josh Josh</actor><actor>Jason Jason</actor><actor>Cobie Cobie</actor><actor>Neil Neil</actor><actor>Alyson Alyson</actor><actor>Lyndsy Lyndsy</actor><actor>David David</actor><actor>Cristin Cristin</actor><director>Pamela Pamela</director><director>Rob Rob</director><writer>Carter Carter</writer><writer>Craig Craig</writer></credits>
     </programme>
-    <programme channel="7489" id="13397695" start="20261206195500 +0100" stop="20261206205900 +0100">
+    <programme channel="7489" id="13397695" start="20261206195500 +0100" stop="20261206212600 +0100">
         <title lang="">The Staircase</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -520795,20 +522489,6 @@ Storm duhet medoemos të shpëtoje babanë nga vdekja...</desc>
         <is_adult>
             0        </is_adult>
         <credits><actor>Colin Colin</actor><actor>Toni Toni</actor><actor>Michael Michael</actor><actor>Patrick Patrick</actor><actor>Sophie Sophie</actor><actor>Odessa Odessa</actor><actor>Dane Dane</actor><actor>Tim Tim</actor><director>Antonio Antonio</director><director>Leigh Leigh</director><writer>Aisha Aisha</writer><writer>Antonio Antonio</writer></credits>
-    </programme>
-    <programme channel="7489" id="13397701" start="20261206205900 +0100" stop="20261206212600 +0100">
-        <title lang="">Emily in Paris</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">Serial        </category>
-        <desc lang="">Lily Collins, Philippine Leroy-Beaulieu, Ashley Park. Aventurat e Emilisë mes Romës dhe Parisit, ku ajo menaxhon zyrën e re italiane dhe përpiqet të krijojë një ekuilibër më të mirë mes jetës dhe punës.</desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13397701/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres><genre>Dramë</genre><genre>Komedi</genre><genre>Romancë</genre></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits><actor>Lily Lily</actor><actor>Philippine Philippine</actor><actor>Ashley Ashley</actor><actor>Lucas Lucas</actor><actor>Samuel Samuel</actor><actor>Bruno Bruno</actor><actor>Camille Camille</actor><actor>Lucien Lucien</actor><director>Andrew Andrew</director><director>Peter Peter</director><writer>Darren Darren</writer><writer>Sarah Sarah</writer></credits>
     </programme>
     <programme channel="7489" id="13397698" start="20261206212600 +0100" stop="20261206220000 +0100">
         <title lang="">Emily in Paris</title>
@@ -521006,7 +522686,7 @@ Storm duhet medoemos të shpëtoje babanë nga vdekja...</desc>
             0        </is_adult>
         <credits><actor>Colin Colin</actor><actor>Toni Toni</actor><actor>Michael Michael</actor><actor>Patrick Patrick</actor><actor>Sophie Sophie</actor><actor>Odessa Odessa</actor><actor>Dane Dane</actor><actor>Tim Tim</actor><director>Antonio Antonio</director><director>Leigh Leigh</director><writer>Aisha Aisha</writer><writer>Antonio Antonio</writer></credits>
     </programme>
-    <programme channel="7489" id="13407386" start="20261207071000 +0100" stop="20261207075200 +0100">
+    <programme channel="7489" id="13407386" start="20261207071000 +0100" stop="20261207075100 +0100">
         <title lang="">Zonja e arit 95</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -521020,7 +522700,7 @@ Storm duhet medoemos të shpëtoje babanë nga vdekja...</desc>
             0        </is_adult>
         <credits><actor>Aracely Aracely</actor><actor>Jorge Jorge</actor><actor>Christian Christian</actor><actor>Hilda Hilda</actor><actor>Eleftheria Eleftheria</actor><actor>Alexandra Alexandra</actor><actor>Aldo Aldo</actor><actor>Joaquín Joaquín</actor><director>Victor Victor</director><director>Victor Victor</director><writer>Roberto Roberto</writer><writer>Eduardo Eduardo</writer></credits>
     </programme>
-    <programme channel="7489" id="13407389" start="20261207075200 +0100" stop="20261207084000 +0100">
+    <programme channel="7489" id="13407389" start="20261207075100 +0100" stop="20261207084000 +0100">
         <title lang="">Zonja e arit 96</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -521076,7 +522756,7 @@ Storm duhet medoemos të shpëtoje babanë nga vdekja...</desc>
             0        </is_adult>
         <credits><actor>Jim Jim</actor><actor>Jerry Jerry</actor><actor>Jurnee Jurnee</actor><actor>Tanya Tanya</actor><actor>Teddy Teddy</actor><actor>Monnae Monnae</actor><actor>Nealla Nealla</actor><actor>Kuno Kuno</actor><director>Charles Charles</director><director>Christine Christine</director><writer>Kevin Kevin</writer><writer>Niels Niels</writer></credits>
     </programme>
-    <programme channel="7489" id="13407401" start="20261207111500 +0100" stop="20261207113600 +0100">
+    <programme channel="7489" id="13407401" start="20261207111500 +0100" stop="20261207113500 +0100">
         <title lang="">How I met your mother</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -521090,7 +522770,7 @@ Storm duhet medoemos të shpëtoje babanë nga vdekja...</desc>
             0        </is_adult>
         <credits><actor>Josh Josh</actor><actor>Jason Jason</actor><actor>Cobie Cobie</actor><actor>Neil Neil</actor><actor>Alyson Alyson</actor><actor>Lyndsy Lyndsy</actor><actor>David David</actor><actor>Cristin Cristin</actor><director>Pamela Pamela</director><director>Rob Rob</director><writer>Carter Carter</writer><writer>Craig Craig</writer></credits>
     </programme>
-    <programme channel="7489" id="13407404" start="20261207113600 +0100" stop="20261207120500 +0100">
+    <programme channel="7489" id="13407404" start="20261207113500 +0100" stop="20261207120500 +0100">
         <title lang="">How I met your mother</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -521146,7 +522826,7 @@ Storm duhet medoemos të shpëtoje babanë nga vdekja...</desc>
             0        </is_adult>
         <credits><actor>Lily Lily</actor><actor>Philippine Philippine</actor><actor>Ashley Ashley</actor><actor>Lucas Lucas</actor><actor>Samuel Samuel</actor><actor>Bruno Bruno</actor><actor>Camille Camille</actor><actor>Lucien Lucien</actor><director>Andrew Andrew</director><director>Peter Peter</director><writer>Darren Darren</writer><writer>Sarah Sarah</writer></credits>
     </programme>
-    <programme channel="7489" id="13407416" start="20261207142000 +0100" stop="20261207150200 +0100">
+    <programme channel="7489" id="13407416" start="20261207142000 +0100" stop="20261207150400 +0100">
         <title lang="">Zonja e arit 97</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -521160,7 +522840,7 @@ Storm duhet medoemos të shpëtoje babanë nga vdekja...</desc>
             0        </is_adult>
         <credits><actor>Aracely Aracely</actor><actor>Jorge Jorge</actor><actor>Christian Christian</actor><actor>Hilda Hilda</actor><actor>Eleftheria Eleftheria</actor><actor>Alexandra Alexandra</actor><actor>Aldo Aldo</actor><actor>Joaquín Joaquín</actor><director>Victor Victor</director><director>Victor Victor</director><writer>Roberto Roberto</writer><writer>Eduardo Eduardo</writer></credits>
     </programme>
-    <programme channel="7489" id="13407419" start="20261207150200 +0100" stop="20261207155500 +0100">
+    <programme channel="7489" id="13407419" start="20261207150400 +0100" stop="20261207155500 +0100">
         <title lang="">Zonja e arit 98</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -521244,7 +522924,7 @@ Storm duhet medoemos të shpëtoje babanë nga vdekja...</desc>
             0        </is_adult>
         <credits><actor>Oliver Oliver</actor><actor>S. S.</actor><actor>Marlyne Marlyne</actor><actor>Lorena Lorena</actor><actor>Nick Nick</actor><actor>Brian Brian</actor><actor>Torrey Torrey</actor><actor>Courtney Courtney</actor><director>Michael Michael</director><director>Anna Anna</director><writer>Michael Michael</writer><writer>Derek Derek</writer></credits>
     </programme>
-    <programme channel="7489" id="13407437" start="20261207192000 +0100" stop="20261207194200 +0100">
+    <programme channel="7489" id="13407437" start="20261207192000 +0100" stop="20261207194100 +0100">
         <title lang="">Schitt’s Creek</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -521258,7 +522938,7 @@ Storm duhet medoemos të shpëtoje babanë nga vdekja...</desc>
             0        </is_adult>
         <credits><actor>Eugene Eugene</actor><actor>Catherine Catherine</actor><actor>Annie Annie</actor><actor>Chris Chris</actor><actor>Emily Emily</actor><actor>Jennifer Jennifer</actor><actor>Sarah Sarah</actor><actor>Karen Karen</actor><director>Dan Dan</director><director>Paul Paul</director><writer>Eugene Eugene</writer><writer>Dan Dan</writer></credits>
     </programme>
-    <programme channel="7489" id="13407440" start="20261207194200 +0100" stop="20261207201000 +0100">
+    <programme channel="7489" id="13407440" start="20261207194100 +0100" stop="20261207201000 +0100">
         <title lang="">Schitt’s Creek</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
