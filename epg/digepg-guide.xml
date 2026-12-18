@@ -124937,7 +124937,7 @@ Ai është i bindur se do ta përballojë lehtësisht ndeshjen me shahistët ven
         <genres><genre>Dramë</genre><genre>Komedi</genre><genre>Romancë</genre></genres>
         <is_adult>
             0        </is_adult>
-        <credits><actor>Bill Bill</actor><actor>Gregor Gregor</actor><actor>Colin Colin</actor><actor>Sienna Sienna</actor><actor>Liam Liam</actor><actor>Emma Emma</actor><director>Richard Richard</director><writer>Richard Richard</writer><actor>Rory Rory</actor><actor>Lulu Lulu</actor></credits>
+        <credits><actor>Bill Bill</actor><actor>Gregor Gregor</actor><actor>Colin Colin</actor><actor>Liam Liam</actor><director>Richard Richard</director><writer>Richard Richard</writer><actor>Rory Rory</actor><actor>Hugh Hugh</actor><actor>Martine Martine</actor><actor>Laura Laura</actor></credits>
     </programme>
     <programme channel="2846674" id="13559530" start="20261219024000 +0100" stop="20261219043000 +0100">
         <title lang="">Për Krishtlindje</title>
@@ -125094,10 +125094,10 @@ Ai është i bindur se do ta përballojë lehtësisht ndeshjen me shahistët ven
         <credits><actor>Dudley Dudley</actor><actor>John John</actor><actor>David David</actor><actor>Burgess Burgess</actor><actor>Judy Judy</actor><actor>Jeffrey Jeffrey</actor><actor>Christian Christian</actor><actor>Carrie Carrie</actor><director>Jeannot Jeannot</director><writer>David David</writer><writer>Leslie Leslie</writer></credits>
     </programme>
     <programme channel="2846674" id="13559563" start="20261219200000 +0100" stop="20261219214000 +0100">
-        <title lang="">Christmas Is Canceled</title>
+        <title lang="">Këtë Vit S’ka Krishtlindje!</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
-        <desc lang="">Emma’s father and her high school frenemy start dating so she embarks on a mission to break up the happy couple.</desc>
+        <desc lang="">Babai i Emës dhe ish-shoqja e tij e gjimnazit vendosin të dalin bashkë pas shumë vitesh, ndaj dhe misioni i saj i radhës do të jetë t’i ndajë.</desc>
         <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13559563/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
@@ -151157,7 +151157,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Paolo Paolo</actor><actor>Luca Luca</actor><actor>Claudia Claudia</actor><actor>Francesca Francesca</actor><actor>Eva Eva</actor><actor>Yasko Yasko</actor><actor>Luana Luana</actor><actor>Fabrizia Fabrizia</actor><director>Francesca Francesca</director><director>Stefano Stefano</director><writer>Stefano Stefano</writer><writer>Sergio Sergio</writer></credits>
     </programme>
-    <programme channel="2275142" id="13495746" start="20261218060000 +0100" stop="20261218062200 +0100">
+    <programme channel="2275142" id="13495746" start="20261218060000 +0100" stop="20261218062000 +0100">
         <title lang="">Sport Mediaset</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151171,7 +151171,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13495749" start="20261218062200 +0100" stop="20261218071400 +0100">
+    <programme channel="2275142" id="13495749" start="20261218062000 +0100" stop="20261218073100 +0100">
         <title lang="">Diario Del Giorno</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151185,7 +151185,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><writer>Andrea Andrea</writer><writer>Emanuela Emanuela</writer></credits>
     </programme>
-    <programme channel="2275142" id="13495752" start="20261218071400 +0100" stop="20261218081000 +0100">
+    <programme channel="2275142" id="13495752" start="20261218073100 +0100" stop="20261218082800 +0100">
         <title lang="">4 di sera</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151199,7 +151199,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Roberto Roberto</actor><actor>Francesca Francesca</actor><actor>Paolo Paolo</actor></credits>
     </programme>
-    <programme channel="2275142" id="13495755" start="20261218081000 +0100" stop="20261218093900 +0100">
+    <programme channel="2275142" id="13495755" start="20261218082800 +0100" stop="20261218095700 +0100">
         <title lang="">Forum</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151213,7 +151213,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Anis Anis</actor><actor>Barbara Barbara</actor><actor>Gianluca Gianluca</actor><actor>Angelo Angelo</actor><actor>Mercedesz Mercedesz</actor><actor>Eva Eva</actor><actor>Jacopo Jacopo</actor><actor>Stefano Stefano</actor><director>Massimiliano Massimiliano</director><director>Italo Italo</director></credits>
     </programme>
-    <programme channel="2275142" id="13495758" start="20261218093900 +0100" stop="20261218105200 +0100">
+    <programme channel="2275142" id="13495758" start="20261218095700 +0100" stop="20261218110700 +0100">
         <title lang="">Lo sportello di Forum</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151227,7 +151227,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Angelo Angelo</actor><actor>Tommy Tommy</actor></credits>
     </programme>
-    <programme channel="2275142" id="13495761" start="20261218105200 +0100" stop="20261218111600 +0100">
+    <programme channel="2275142" id="13495761" start="20261218110700 +0100" stop="20261218113000 +0100">
         <title lang="">The Bold and the Beautiful</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -151241,7 +151241,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Katherine Katherine</actor><actor>Ronn Ronn</actor><actor>John John</actor><actor>Susan Susan</actor><actor>Hunter Hunter</actor><actor>Jacqueline Jacqueline</actor><actor>Scott Scott</actor><actor>Thorsten Thorsten</actor><director>Susan Susan</director><director>Michael Michael</director><writer>William William</writer><writer>Lee Lee</writer></credits>
     </programme>
-    <programme channel="2275142" id="13495764" start="20261218111600 +0100" stop="20261218114700 +0100">
+    <programme channel="2275142" id="13495764" start="20261218113000 +0100" stop="20261218120100 +0100">
         <title lang="">Studio Aperto Mag</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151255,7 +151255,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Francesca Francesca</actor><actor>Alessandra Alessandra</actor><actor>Manuela Manuela</actor><actor>Claudio Claudio</actor><actor>Anna Anna</actor><actor>Roberta Roberta</actor><actor>Patrizia Patrizia</actor><actor>Silvia Silvia</actor><director>Mario Mario</director><director>Roberta Roberta</director><writer>Cesara Cesara</writer><writer>Emilio Emilio</writer></credits>
     </programme>
-    <programme channel="2275142" id="13495767" start="20261218114700 +0100" stop="20261218125300 +0100">
+    <programme channel="2275142" id="13495767" start="20261218120100 +0100" stop="20261218130600 +0100">
         <title lang="">Uomini e donne</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151269,7 +151269,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Maria Maria</actor><actor>Alessandra Alessandra</actor><actor>Cristina Cristina</actor><actor>Roberto Roberto</actor><actor>Costantino Costantino</actor><actor>Lana Lana</actor><actor>Tinì Tinì</actor><actor>Roberta Roberta</actor><director>Laura Laura</director><writer>Maria Maria</writer><writer>Alberto Alberto</writer></credits>
     </programme>
-    <programme channel="2275142" id="13495770" start="20261218125300 +0100" stop="20261218140000 +0100">
+    <programme channel="2275142" id="13495770" start="20261218130600 +0100" stop="20261218140000 +0100">
         <title lang="">Avanti un altro!</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151283,7 +151283,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Paolo Paolo</actor><actor>Luca Luca</actor><actor>Claudia Claudia</actor><actor>Francesca Francesca</actor><actor>Eva Eva</actor><actor>Yasko Yasko</actor><actor>Luana Luana</actor><actor>Fabrizia Fabrizia</actor><director>Francesca Francesca</director><director>Stefano Stefano</director><writer>Stefano Stefano</writer><writer>Sergio Sergio</writer></credits>
     </programme>
-    <programme channel="2275142" id="13495773" start="20261218140000 +0100" stop="20261218143400 +0100">
+    <programme channel="2275142" id="13495773" start="20261218140000 +0100" stop="20261218143200 +0100">
         <title lang="">Tg5</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151297,7 +151297,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13495776" start="20261218143400 +0100" stop="20261218151100 +0100">
+    <programme channel="2275142" id="13495776" start="20261218143200 +0100" stop="20261218151400 +0100">
         <title lang="">Sport Mediaset</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151311,7 +151311,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13495779" start="20261218151100 +0100" stop="20261218152300 +0100">
+    <programme channel="2275142" id="13495779" start="20261218151400 +0100" stop="20261218152500 +0100">
         <title lang="">Sport Mediaset Extra</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151325,7 +151325,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13495782" start="20261218152300 +0100" stop="20261218170400 +0100">
+    <programme channel="2275142" id="13495782" start="20261218152500 +0100" stop="20261218171000 +0100">
         <title lang="">Mattino Cinque</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151339,7 +151339,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Federica Federica</actor><actor>Francesco Francesco</actor><actor>Claudio Claudio</actor><actor>Paolo Paolo</actor><actor>Federico Federico</actor><actor>Barbara Barbara</actor><actor>Eva Eva</actor></credits>
     </programme>
-    <programme channel="2275142" id="13495785" start="20261218170400 +0100" stop="20261218182800 +0100">
+    <programme channel="2275142" id="13495785" start="20261218171000 +0100" stop="20261218184100 +0100">
         <title lang="">Ore 11</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151353,7 +151353,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Milo Milo</actor></credits>
     </programme>
-    <programme channel="2275142" id="13495788" start="20261218182800 +0100" stop="20261218185400 +0100">
+    <programme channel="2275142" id="13495788" start="20261218184100 +0100" stop="20261218190600 +0100">
         <title lang="">Amici di Maria de Filippi</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -151367,7 +151367,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Maria Maria</actor><actor>Alessandra Alessandra</actor><actor>Rudy Rudy</actor><actor>Garrison Garrison</actor><actor>Anbeta Anbeta</actor><actor>Luca Luca</actor><actor>Lorella Lorella</actor><actor>Raimondo Raimondo</actor><director>Paolo Paolo</director><writer>Luca Luca</writer><writer>Riccardo Riccardo</writer></credits>
     </programme>
-    <programme channel="2275142" id="13495791" start="20261218185400 +0100" stop="20261218192500 +0100">
+    <programme channel="2275142" id="13495791" start="20261218190600 +0100" stop="20261218193800 +0100">
         <title lang="">Studio Aperto Mag</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151381,7 +151381,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Francesca Francesca</actor><actor>Alessandra Alessandra</actor><actor>Manuela Manuela</actor><actor>Claudio Claudio</actor><actor>Anna Anna</actor><actor>Roberta Roberta</actor><actor>Patrizia Patrizia</actor><actor>Silvia Silvia</actor><director>Mario Mario</director><director>Roberta Roberta</director><writer>Cesara Cesara</writer><writer>Emilio Emilio</writer></credits>
     </programme>
-    <programme channel="2275142" id="13495794" start="20261218192500 +0100" stop="20261218204200 +0100">
+    <programme channel="2275142" id="13495794" start="20261218193800 +0100" stop="20261218210000 +0100">
         <title lang="">Dentro la notizia</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151395,21 +151395,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Gianluigi Gianluigi</actor><director>Davide Davide</director></credits>
     </programme>
-    <programme channel="2275142" id="13495797" start="20261218204200 +0100" stop="20261218210000 +0100">
-        <title lang="">10 Minuti</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">        </category>
-        <desc lang=""></desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13495797/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres><genre>Talk-show</genre><genre>Politike</genre></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits><actor>Nicola Nicola</actor></credits>
-    </programme>
-    <programme channel="2275142" id="13495800" start="20261218210000 +0100" stop="20261218211200 +0100">
+    <programme channel="2275142" id="13495800" start="20261218210000 +0100" stop="20261218211100 +0100">
         <title lang="">Tg5 Prima pagina</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151423,7 +151409,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13495803" start="20261218211200 +0100" stop="20261218214300 +0100">
+    <programme channel="2275142" id="13495803" start="20261218211100 +0100" stop="20261218214200 +0100">
         <title lang="">Tg5</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151437,7 +151423,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13495806" start="20261218214300 +0100" stop="20261218232300 +0100">
+    <programme channel="2275142" id="13495806" start="20261218214200 +0100" stop="20261218235400 +0100">
         <title lang="">Eros Ramazzotti - Una storia importante</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151451,7 +151437,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Eros Eros</actor></credits>
     </programme>
-    <programme channel="2275142" id="13495809" start="20261218232300 +0100" stop="20261219021500 +0100">
+    <programme channel="2275142" id="13495809" start="20261218235400 +0100" stop="20261219024800 +0100">
         <title lang="">Dritto e rovescio</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151465,7 +151451,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Paolo Paolo</actor><actor>Alex Alex</actor><director>Dario Dario</director><director>Davide Davide</director><writer>Beppe Beppe</writer><writer>Elena Elena</writer></credits>
     </programme>
-    <programme channel="2275142" id="13503106" start="20261219021500 +0100" stop="20261219030500 +0100">
+    <programme channel="2275142" id="13503106" start="20261219024800 +0100" stop="20261219041000 +0100">
         <title lang="">Diario Del Giorno</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151479,49 +151465,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><writer>Andrea Andrea</writer><writer>Emanuela Emanuela</writer></credits>
     </programme>
-    <programme channel="2275142" id="13503109" start="20261219030500 +0100" stop="20261219032600 +0100">
-        <title lang="">Sport Mediaset</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">Info        </category>
-        <desc lang=""></desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13503109/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres><genre>Sport</genre></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits></credits>
-    </programme>
-    <programme channel="2275142" id="13503112" start="20261219032600 +0100" stop="20261219035800 +0100">
-        <title lang="">Studio Aperto Mag</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">Info        </category>
-        <desc lang=""></desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13503112/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits><actor>Francesca Francesca</actor><actor>Alessandra Alessandra</actor><actor>Manuela Manuela</actor><actor>Claudio Claudio</actor><actor>Anna Anna</actor><actor>Roberta Roberta</actor><actor>Patrizia Patrizia</actor><actor>Silvia Silvia</actor><director>Mario Mario</director><director>Roberta Roberta</director><writer>Cesara Cesara</writer><writer>Emilio Emilio</writer></credits>
-    </programme>
-    <programme channel="2275142" id="13503115" start="20261219035800 +0100" stop="20261219040800 +0100">
-        <title lang="">10 Minuti</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">        </category>
-        <desc lang=""></desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13503115/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres><genre>Talk-show</genre><genre>Politike</genre></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits><actor>Nicola Nicola</actor></credits>
-    </programme>
-    <programme channel="2275142" id="13503118" start="20261219040800 +0100" stop="20261219050600 +0100">
+    <programme channel="2275142" id="13503118" start="20261219041000 +0100" stop="20261219050700 +0100">
         <title lang="">Realpolitik</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151535,7 +151479,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Tommaso Tommaso</actor></credits>
     </programme>
-    <programme channel="2275142" id="13503121" start="20261219050600 +0100" stop="20261219060000 +0100">
+    <programme channel="2275142" id="13503121" start="20261219050700 +0100" stop="20261219060000 +0100">
         <title lang="">Avanti un altro!</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151549,7 +151493,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Paolo Paolo</actor><actor>Luca Luca</actor><actor>Claudia Claudia</actor><actor>Francesca Francesca</actor><actor>Eva Eva</actor><actor>Yasko Yasko</actor><actor>Luana Luana</actor><actor>Fabrizia Fabrizia</actor><director>Francesca Francesca</director><director>Stefano Stefano</director><writer>Stefano Stefano</writer><writer>Sergio Sergio</writer></credits>
     </programme>
-    <programme channel="2275142" id="13503124" start="20261219060000 +0100" stop="20261219062200 +0100">
+    <programme channel="2275142" id="13503124" start="20261219060000 +0100" stop="20261219062000 +0100">
         <title lang="">Sport Mediaset</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151563,7 +151507,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13503127" start="20261219062200 +0100" stop="20261219071400 +0100">
+    <programme channel="2275142" id="13503127" start="20261219062000 +0100" stop="20261219073900 +0100">
         <title lang="">Diario Del Giorno</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151577,7 +151521,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><writer>Andrea Andrea</writer><writer>Emanuela Emanuela</writer></credits>
     </programme>
-    <programme channel="2275142" id="13503130" start="20261219071400 +0100" stop="20261219080900 +0100">
+    <programme channel="2275142" id="13503130" start="20261219073900 +0100" stop="20261219083400 +0100">
         <title lang="">Realpolitik</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151591,7 +151535,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Tommaso Tommaso</actor></credits>
     </programme>
-    <programme channel="2275142" id="13503133" start="20261219080900 +0100" stop="20261219093800 +0100">
+    <programme channel="2275142" id="13503133" start="20261219083400 +0100" stop="20261219100200 +0100">
         <title lang="">Forum</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151605,7 +151549,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Anis Anis</actor><actor>Barbara Barbara</actor><actor>Gianluca Gianluca</actor><actor>Angelo Angelo</actor><actor>Mercedesz Mercedesz</actor><actor>Eva Eva</actor><actor>Jacopo Jacopo</actor><actor>Stefano Stefano</actor><director>Massimiliano Massimiliano</director><director>Italo Italo</director></credits>
     </programme>
-    <programme channel="2275142" id="13503136" start="20261219093800 +0100" stop="20261219105100 +0100">
+    <programme channel="2275142" id="13503136" start="20261219100200 +0100" stop="20261219111000 +0100">
         <title lang="">Lo sportello di Forum</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151619,7 +151563,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Angelo Angelo</actor><actor>Tommy Tommy</actor></credits>
     </programme>
-    <programme channel="2275142" id="13503139" start="20261219105100 +0100" stop="20261219111300 +0100">
+    <programme channel="2275142" id="13503139" start="20261219111000 +0100" stop="20261219113200 +0100">
         <title lang="">The Bold and the Beautiful</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -151633,7 +151577,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Katherine Katherine</actor><actor>Ronn Ronn</actor><actor>John John</actor><actor>Susan Susan</actor><actor>Hunter Hunter</actor><actor>Jacqueline Jacqueline</actor><actor>Scott Scott</actor><actor>Thorsten Thorsten</actor><director>Susan Susan</director><director>Michael Michael</director><writer>William William</writer><writer>Lee Lee</writer></credits>
     </programme>
-    <programme channel="2275142" id="13503142" start="20261219111300 +0100" stop="20261219125200 +0100">
+    <programme channel="2275142" id="13503142" start="20261219113200 +0100" stop="20261219130800 +0100">
         <title lang="">1</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151647,7 +151591,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13503145" start="20261219125200 +0100" stop="20261219140000 +0100">
+    <programme channel="2275142" id="13503145" start="20261219130800 +0100" stop="20261219140000 +0100">
         <title lang="">Avanti un altro!</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151661,7 +151605,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Paolo Paolo</actor><actor>Luca Luca</actor><actor>Claudia Claudia</actor><actor>Francesca Francesca</actor><actor>Eva Eva</actor><actor>Yasko Yasko</actor><actor>Luana Luana</actor><actor>Fabrizia Fabrizia</actor><director>Francesca Francesca</director><director>Stefano Stefano</director><writer>Stefano Stefano</writer><writer>Sergio Sergio</writer></credits>
     </programme>
-    <programme channel="2275142" id="13503148" start="20261219140000 +0100" stop="20261219143400 +0100">
+    <programme channel="2275142" id="13503148" start="20261219140000 +0100" stop="20261219143300 +0100">
         <title lang="">Tg5</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151675,7 +151619,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13503151" start="20261219143400 +0100" stop="20261219143500 +0100">
+    <programme channel="2275142" id="13503151" start="20261219143300 +0100" stop="20261219143500 +0100">
         <title lang="">A tavola con GialloZafferano</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -151689,7 +151633,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13503154" start="20261219143500 +0100" stop="20261219143700 +0100">
+    <programme channel="2275142" id="13503154" start="20261219143500 +0100" stop="20261219143800 +0100">
         <title lang="">A tavola con GialloZafferano</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -151703,7 +151647,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13503157" start="20261219143700 +0100" stop="20261219151000 +0100">
+    <programme channel="2275142" id="13503157" start="20261219143800 +0100" stop="20261219151000 +0100">
         <title lang="">Sport Mediaset</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151717,7 +151661,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13503160" start="20261219151000 +0100" stop="20261219160000 +0100">
+    <programme channel="2275142" id="13503160" start="20261219151000 +0100" stop="20261219155900 +0100">
         <title lang="">Histori perallore</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -151731,7 +151675,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Burak Burak</actor><actor>Su Su</actor><actor>Gurkan Gurkan</actor><actor>Özlem Özlem</actor><actor>Kerem Kerem</actor><actor>Emel Emel</actor><actor>Deniz Deniz</actor><actor>Yüksel Yüksel</actor><director>Emre Emre</director><writer>Selda Selda</writer><writer>Cihan Cihan</writer></credits>
     </programme>
-    <programme channel="2275142" id="13503163" start="20261219160000 +0100" stop="20261219164500 +0100">
+    <programme channel="2275142" id="13503163" start="20261219155900 +0100" stop="20261219164100 +0100">
         <title lang="">Histori perallore</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -151745,7 +151689,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Burak Burak</actor><actor>Su Su</actor><actor>Gurkan Gurkan</actor><actor>Özlem Özlem</actor><actor>Kerem Kerem</actor><actor>Emel Emel</actor><actor>Deniz Deniz</actor><actor>Yüksel Yüksel</actor><director>Emre Emre</director><writer>Selda Selda</writer><writer>Cihan Cihan</writer></credits>
     </programme>
-    <programme channel="2275142" id="13503166" start="20261219164500 +0100" stop="20261219173000 +0100">
+    <programme channel="2275142" id="13503166" start="20261219164100 +0100" stop="20261219172500 +0100">
         <title lang="">Histori perallore</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -151759,7 +151703,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Burak Burak</actor><actor>Su Su</actor><actor>Gurkan Gurkan</actor><actor>Özlem Özlem</actor><actor>Kerem Kerem</actor><actor>Emel Emel</actor><actor>Deniz Deniz</actor><actor>Yüksel Yüksel</actor><director>Emre Emre</director><writer>Selda Selda</writer><writer>Cihan Cihan</writer></credits>
     </programme>
-    <programme channel="2275142" id="13503169" start="20261219173000 +0100" stop="20261219194800 +0100">
+    <programme channel="2275142" id="13503169" start="20261219172500 +0100" stop="20261219193700 +0100">
         <title lang="">The Blunder</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -151773,7 +151717,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Toni Toni</actor><actor>Salvatore Salvatore</actor><actor>Valentino Valentino</actor><actor>Tommaso Tommaso</actor><actor>Pascal Pascal</actor><actor>Leonardo Leonardo</actor><actor>Andrea Andrea</actor><director>Roberto Roberto</director><writer>Roberto Roberto</writer><writer>Ugo Ugo</writer><actor>Giulia Giulia</actor></credits>
     </programme>
-    <programme channel="2275142" id="13503172" start="20261219194800 +0100" stop="20261219210000 +0100">
+    <programme channel="2275142" id="13503172" start="20261219193700 +0100" stop="20261219210000 +0100">
         <title lang="">Dalla parte degli animali</title>
         <sub-title lang=""></sub-title>
         <category lang="">Dokumentar        </category>
@@ -151787,7 +151731,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Michela Michela</actor><director>Lorenzo Lorenzo</director><writer>Michela Michela</writer></credits>
     </programme>
-    <programme channel="2275142" id="13503175" start="20261219210000 +0100" stop="20261219211200 +0100">
+    <programme channel="2275142" id="13503175" start="20261219210000 +0100" stop="20261219211100 +0100">
         <title lang="">Tg5 Prima pagina</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151801,7 +151745,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13503178" start="20261219211200 +0100" stop="20261219214300 +0100">
+    <programme channel="2275142" id="13503178" start="20261219211100 +0100" stop="20261219214200 +0100">
         <title lang="">Tg5</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151815,7 +151759,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13503181" start="20261219214300 +0100" stop="20261220003200 +0100">
+    <programme channel="2275142" id="13503181" start="20261219214200 +0100" stop="20261220003600 +0100">
         <title lang="">Quarto Grado</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151829,7 +151773,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13513096" start="20261220003200 +0100" stop="20261220011600 +0100">
+    <programme channel="2275142" id="13513096" start="20261220003600 +0100" stop="20261220012000 +0100">
         <title lang="">Laura Whitmore on Britain’s Teen Killers</title>
         <sub-title lang=""></sub-title>
         <category lang="">Dokumentar        </category>
@@ -151843,21 +151787,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Laura Laura</actor><director>Hannah Hannah</director></credits>
     </programme>
-    <programme channel="2275142" id="13513099" start="20261220011600 +0100" stop="20261220021600 +0100">
-        <title lang="">Diario del Weekend</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">Info        </category>
-        <desc lang=""></desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13513099/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits></credits>
-    </programme>
-    <programme channel="2275142" id="13513102" start="20261220021600 +0100" stop="20261220024900 +0100">
+    <programme channel="2275142" id="13513102" start="20261220012000 +0100" stop="20261220015300 +0100">
         <title lang="">Sport Mediaset</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151871,7 +151801,21 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="2275142" id="13513105" start="20261220024900 +0100" stop="20261220034400 +0100">
+    <programme channel="2275142" id="13513099" start="20261220015300 +0100" stop="20261220024700 +0100">
+        <title lang="">Diario del Weekend</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">Info        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13513099/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="2275142" id="13513105" start="20261220024700 +0100" stop="20261220034200 +0100">
         <title lang="">Realpolitik</title>
         <sub-title lang=""></sub-title>
         <category lang="">Info        </category>
@@ -151885,7 +151829,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Tommaso Tommaso</actor></credits>
     </programme>
-    <programme channel="2275142" id="13513108" start="20261220034400 +0100" stop="20261220035100 +0100">
+    <programme channel="2275142" id="13513108" start="20261220034200 +0100" stop="20261220034900 +0100">
         <title lang="">Lo sapevi che?</title>
         <sub-title lang=""></sub-title>
         <category lang="">Dokumentar        </category>
@@ -151899,7 +151843,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Crisula Crisula</actor><actor>Gianpaolo Gianpaolo</actor><director>Tommaso Tommaso</director><writer>Luigi Luigi</writer><writer>Lea Lea</writer></credits>
     </programme>
-    <programme channel="2275142" id="13513111" start="20261220035100 +0100" stop="20261220035800 +0100">
+    <programme channel="2275142" id="13513111" start="20261220034900 +0100" stop="20261220035500 +0100">
         <title lang="">Lo sapevi che?</title>
         <sub-title lang=""></sub-title>
         <category lang="">Dokumentar        </category>
@@ -151913,7 +151857,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Crisula Crisula</actor><actor>Gianpaolo Gianpaolo</actor><director>Tommaso Tommaso</director><writer>Luigi Luigi</writer><writer>Lea Lea</writer></credits>
     </programme>
-    <programme channel="2275142" id="13513114" start="20261220035800 +0100" stop="20261220040500 +0100">
+    <programme channel="2275142" id="13513114" start="20261220035500 +0100" stop="20261220040300 +0100">
         <title lang="">Lo sapevi che?</title>
         <sub-title lang=""></sub-title>
         <category lang="">Dokumentar        </category>
@@ -151927,7 +151871,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Crisula Crisula</actor><actor>Gianpaolo Gianpaolo</actor><director>Tommaso Tommaso</director><writer>Luigi Luigi</writer><writer>Lea Lea</writer></credits>
     </programme>
-    <programme channel="2275142" id="13513117" start="20261220040500 +0100" stop="20261220045800 +0100">
+    <programme channel="2275142" id="13513117" start="20261220040300 +0100" stop="20261220045800 +0100">
         <title lang="">Avanti un altro!</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -151941,7 +151885,7 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
             0        </is_adult>
         <credits><actor>Paolo Paolo</actor><actor>Luca Luca</actor><actor>Claudia Claudia</actor><actor>Francesca Francesca</actor><actor>Eva Eva</actor><actor>Yasko Yasko</actor><actor>Luana Luana</actor><actor>Fabrizia Fabrizia</actor><director>Francesca Francesca</director><director>Stefano Stefano</director><writer>Stefano Stefano</writer><writer>Sergio Sergio</writer></credits>
     </programme>
-    <programme channel="2275142" id="13513120" start="20261220045800 +0100" stop="20261220060000 +0100">
+    <programme channel="2275142" id="13513120" start="20261220045800 +0100" stop="20261220054700 +0100">
         <title lang="">Melaverde</title>
         <sub-title lang=""></sub-title>
         <category lang="">Dokumentar        </category>
@@ -151954,6 +151898,48 @@ Rruga e Ekipit Italian të futbollit, drejt kurorës së Kampiones së Europës.
         <is_adult>
             0        </is_adult>
         <credits><actor>Gabriella Gabriella</actor><actor>Toni Toni</actor><actor>Ellen Ellen</actor><actor>Edoardo Edoardo</actor><actor>Vincenzo Vincenzo</actor><director>Giancarlo Giancarlo</director><director>Michele Michele</director><writer>Giacomo Giacomo</writer></credits>
+    </programme>
+    <programme channel="2275142" id="13573419" start="20261220054700 +0100" stop="20261220055100 +0100">
+        <title lang="">TG4 Medicina</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">Info        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13573419/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Shëndeti</genre><genre>Reportazh</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="2275142" id="13573422" start="20261220055100 +0100" stop="20261220055600 +0100">
+        <title lang="">TG4 Cash</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">Info        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13573422/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Business and Finance</genre><genre>Reportazh</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="2275142" id="13573425" start="20261220055600 +0100" stop="20261220060000 +0100">
+        <title lang="">TG4 Cash</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">Info        </category>
+        <desc lang=""></desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13573425/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Business and Finance</genre><genre>Reportazh</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
     </programme>
     <programme channel="2275142" id="13513123" start="20261220060000 +0100" stop="20261220063200 +0100">
         <title lang="">Sport Mediaset</title>
@@ -202935,7 +202921,7 @@ Në këto dy dekada plus, hitet më të suksesshme nga artistët e atyre dhe kë
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="721773" id="13506920" start="20261219080000 +0100" stop="20261219152000 +0100">
+    <programme channel="721773" id="13506920" start="20261219080000 +0100" stop="20261219122000 +0100">
         <title lang="">Programet e TS4 HD</title>
         <sub-title lang=""></sub-title>
         <category lang="">Sport        </category>
@@ -202945,6 +202931,20 @@ Në këto dy dekada plus, hitet më të suksesshme nga artistët e atyre dhe kë
         <star-rating><value>0</value></star-rating>
         <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
         <genres></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits></credits>
+    </programme>
+    <programme channel="721773" id="13573428" start="20261219122000 +0100" stop="20261219152000 +0100">
+        <title lang="">WOLFSBURG vs ARMINIA !</title>
+        <sub-title lang="">Bundesliga 2</sub-title>
+        <category lang="">Sport        </category>
+        <desc lang="">Bundesliga 2 , kampionati gjerman i futbollit. Java e 16. Sezoni 2026/27. Në koment: Molgen Balena.</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13573428/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Futboll</genre></genres>
         <is_adult>
             0        </is_adult>
         <credits></credits>
@@ -252899,7 +252899,7 @@ I rapporti tra Gibbs e Fornell, come ben sappiamo, non sono idilliaci e la convi
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="81299" id="13482044" start="20261217203900 +0100" stop="20261218043000 +0100">
+    <programme channel="81299" id="13482044" start="20261217203900 +0100" stop="20261218043600 +0100">
         <title lang="">La ruota della fortuna ’26</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -252912,20 +252912,6 @@ I rapporti tra Gibbs e Fornell, come ben sappiamo, non sono idilliaci e la convi
         <is_adult>
             0        </is_adult>
         <credits><actor>Mike Mike</actor><actor>Ludovico Ludovico</actor><actor>Davide Davide</actor><actor>Alvise Alvise</actor><actor>Paola Paola</actor><actor>Miriana Miriana</actor><actor>Illy Illy</actor><actor>Nancy Nancy</actor><director>Mario Mario</director><director>Franco Franco</director></credits>
-    </programme>
-    <programme channel="81299" id="13555735" start="20261218043000 +0100" stop="20261218043600 +0100">
-        <title lang="">Squadra Antimafia</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">Serial        </category>
-        <desc lang="">Le storie della mafia a Palermo raccontate dalla squadra antimafia della città.</desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13555735/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres><genre>Aksion</genre><genre>Dramë</genre><genre>Krim</genre></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits><actor>Giulia Giulia</actor><actor>Paolo Paolo</actor><actor>Giordano Giordano</actor><actor>Marco Marco</actor><actor>Dino Dino</actor><actor>Simona Simona</actor><actor>Francesco Francesco</actor><actor>Bruno Bruno</actor><director>Kristoph Kristoph</director><director>Beniamino Beniamino</director><writer>Stefano Stefano</writer><writer>Leonardo Leonardo</writer></credits>
     </programme>
     <programme channel="81299" id="13569128" start="20261218043600 +0100" stop="20261218061500 +0100">
         <title lang="">Squadra Antimafia</title>
@@ -253739,7 +253725,7 @@ I rapporti tra Gibbs e Fornell, come ben sappiamo, non sono idilliaci e la convi
             0        </is_adult>
         <credits><actor>Mike Mike</actor><actor>Ludovico Ludovico</actor><actor>Davide Davide</actor><actor>Alvise Alvise</actor><actor>Paola Paola</actor><actor>Miriana Miriana</actor><actor>Illy Illy</actor><actor>Nancy Nancy</actor><director>Mario Mario</director><director>Franco Franco</director></credits>
     </programme>
-    <programme channel="81299" id="13516209" start="20261219212000 +0100" stop="20261219232000 +0100">
+    <programme channel="81299" id="13516209" start="20261219212000 +0100" stop="20261220045700 +0100">
         <title lang="">Il volo - uno per tutti</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -253753,47 +253739,19 @@ I rapporti tra Gibbs e Fornell, come ben sappiamo, non sono idilliaci e la convi
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="81299" id="13516212" start="20261220060000 +0100" stop="20261220061500 +0100">
-        <title lang="">Prima pagina TG5</title>
+    <programme channel="81299" id="13573413" start="20261220045700 +0100" stop="20261220064500 +0100">
+        <title lang="">Squadra Antimafia</title>
         <sub-title lang=""></sub-title>
-        <category lang="">Info        </category>
-        <desc lang="">Prima edizione quotidiana del notiziario televisivo a cura della redazione giornalistica di Canale 5.</desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13516212/instance_id/1"></icon>
+        <category lang="">Serial        </category>
+        <desc lang="">Le storie della mafia a Palermo raccontate dalla squadra antimafia della città.</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13573413/instance_id/1"></icon>
         <date>2026</date>
         <star-rating><value>0</value></star-rating>
         <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres></genres>
+        <genres><genre>Aksion</genre><genre>Dramë</genre><genre>Krim</genre></genres>
         <is_adult>
             0        </is_adult>
-        <credits></credits>
-    </programme>
-    <programme channel="81299" id="13516215" start="20261220061500 +0100" stop="20261220063000 +0100">
-        <title lang="">Prima pagina TG5</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">Info        </category>
-        <desc lang="">Prima edizione quotidiana del notiziario televisivo a cura della redazione giornalistica di Canale 5.</desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13516215/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits></credits>
-    </programme>
-    <programme channel="81299" id="13516218" start="20261220063000 +0100" stop="20261220064500 +0100">
-        <title lang="">Prima pagina TG5</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">Info        </category>
-        <desc lang="">Prima edizione quotidiana del notiziario televisivo a cura della redazione giornalistica di Canale 5.</desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13516218/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits></credits>
+        <credits><actor>Giulia Giulia</actor><actor>Paolo Paolo</actor><actor>Giordano Giordano</actor><actor>Marco Marco</actor><actor>Dino Dino</actor><actor>Simona Simona</actor><actor>Francesco Francesco</actor><actor>Bruno Bruno</actor><director>Kristoph Kristoph</director><director>Beniamino Beniamino</director><writer>Stefano Stefano</writer><writer>Leonardo Leonardo</writer></credits>
     </programme>
     <programme channel="81299" id="13512395" start="20261220064500 +0100" stop="20261220070000 +0100">
         <title lang="">Prima pagina TG5</title>
@@ -254159,7 +254117,7 @@ I rapporti tra Gibbs e Fornell, come ben sappiamo, non sono idilliaci e la convi
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="81299" id="13516233" start="20261220220700 +0100" stop="20261221060000 +0100">
+    <programme channel="81299" id="13516233" start="20261220220700 +0100" stop="20261220233000 +0100">
         <title lang="">Il treno dei bambini</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -254172,6 +254130,20 @@ I rapporti tra Gibbs e Fornell, come ben sappiamo, non sono idilliaci e la convi
         <is_adult>
             0        </is_adult>
         <credits><actor>Barbara Barbara</actor><actor>Serena Serena</actor><actor>Stefano Stefano</actor><actor>Christian Christian</actor><actor>Francesco Francesco</actor><actor>Antonia Antonia</actor><actor>Monica Monica</actor><actor>Dora Dora</actor><director>Cristina Cristina</director><writer>Viola Viola</writer><writer>Furio Furio</writer></credits>
+    </programme>
+    <programme channel="81299" id="13573416" start="20261220233000 +0100" stop="20261221060000 +0100">
+        <title lang="">Pressing - Nel cuore dello sport</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">        </category>
+        <desc lang="">Il programma in diretta con highlights, gol, interviste e commenti della giornata di calcio di Serie A. Condotto da Alberto Brandi e Monica Bertini.</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13573416/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>Talk-show</genre><genre>Sport</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits><actor>Marino Marino</actor><actor>Raimondo Raimondo</actor><actor>Pierluigi Pierluigi</actor><actor>Giorgia Giorgia</actor><actor>Elena Elena</actor><actor>Massimo Massimo</actor><actor>Monica Monica</actor><director>Giancarlo Giancarlo</director><director>Paolo Paolo</director></credits>
     </programme>
     <programme channel="81299" id="13526530" start="20261221060000 +0100" stop="20261221061500 +0100">
         <title lang="">Prima pagina TG5</title>
@@ -258233,7 +258205,7 @@ I rapporti tra Gibbs e Fornell, come ben sappiamo, non sono idilliaci e la convi
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="81298" id="13494894" start="20261218084500 +0100" stop="20261218095800 +0100">
+    <programme channel="81298" id="13494894" start="20261218084500 +0100" stop="20261218095500 +0100">
         <title lang="">Radio2 Social Club</title>
         <sub-title lang=""></sub-title>
         <category lang="">        </category>
@@ -258246,6 +258218,20 @@ I rapporti tra Gibbs e Fornell, come ben sappiamo, non sono idilliaci e la convi
         <is_adult>
             0        </is_adult>
         <credits><actor>Luca Luca</actor><actor>Ema Ema</actor><director>Mauro Mauro</director><director>Giuseppe Giuseppe</director></credits>
+    </programme>
+    <programme channel="81298" id="13573410" start="20261218095500 +0100" stop="20261218095800 +0100">
+        <title lang="">Gli imperdibili</title>
+        <sub-title lang=""></sub-title>
+        <category lang="">Serial        </category>
+        <desc lang="">RUBRICA - Backstage, anteprime, eventi e curiosità dentro lo schermo. E’ il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet RAI. - Regia di Valerio Fagioli Responsabile programma Clelia Fasano Autrici Cinzia De Ponti, Rita Iocchi, Gabriella Belloni</desc>
+        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13573410/instance_id/1"></icon>
+        <date>2026</date>
+        <star-rating><value>0</value></star-rating>
+        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
+        <genres><genre>info</genre></genres>
+        <is_adult>
+            0        </is_adult>
+        <credits><director>Francesco Francesco</director></credits>
     </programme>
     <programme channel="81298" id="13494900" start="20261218095800 +0100" stop="20261218100000 +0100">
         <title lang="">Meteo 2</title>
@@ -313815,7 +313801,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="12930" id="13555113" start="20261219084500 +0100" stop="20261219100500 +0100">
+    <programme channel="12930" id="13555113" start="20261219084500 +0100" stop="20261219100600 +0100">
         <title lang="">Thirrja</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -313829,7 +313815,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits><actor>Astrit Astrit</actor><actor>Liri Liri</actor><actor>Ndrek Ndrek</actor><actor>Albert Albert</actor><actor>Nikolin Nikolin</actor><actor>Vangjel Vangjel</actor><actor>Tinka Tinka</actor><actor>Viktor Viktor</actor><director>Fehmi Fehmi</director><writer>Kujtim Kujtim</writer></credits>
     </programme>
-    <programme channel="12930" id="13555116" start="20261219100500 +0100" stop="20261219115500 +0100">
+    <programme channel="12930" id="13555116" start="20261219100600 +0100" stop="20261219115600 +0100">
         <title lang="">Nga mesi i errësirës</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -313843,7 +313829,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits><actor>Krenar Krenar</actor><actor>Perika Perika</actor><actor>Zhani Zhani</actor><actor>Tonin Tonin</actor><actor>Ndrek Ndrek</actor><actor>Enver Enver</actor><actor>Albert Albert</actor><actor>Reshat Reshat</actor><director>Kristaq Kristaq</director><writer>Vath Vath</writer><writer>Neshat Neshat</writer></credits>
     </programme>
-    <programme channel="12930" id="13555119" start="20261219115500 +0100" stop="20261219133500 +0100">
+    <programme channel="12930" id="13555119" start="20261219115600 +0100" stop="20261219133500 +0100">
         <title lang="">Gunat përmbi tela</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -313871,7 +313857,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits><actor>Ilirian Ilirian</actor><actor>Roza Roza</actor><actor>Anila Anila</actor><actor>Kastriot Kastriot</actor><actor>Spiro Spiro</actor><actor>Birçe Birçe</actor><actor>Vangjel Vangjel</actor><actor>Bujar Bujar</actor><director>Dhimiter Dhimiter</director><writer>Dhimiter Dhimiter</writer></credits>
     </programme>
-    <programme channel="12930" id="13555125" start="20261219151500 +0100" stop="20261219163000 +0100">
+    <programme channel="12930" id="13555125" start="20261219151500 +0100" stop="20261219163100 +0100">
         <title lang="">Njeriu i mirë</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -313885,7 +313871,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits><actor>Bujar Bujar</actor><actor>Vangjush Vangjush</actor><actor>Eva Eva</actor><actor>Thimi Thimi</actor><actor>Kolë Kolë</actor><actor>Irakli Irakli</actor><actor>Ervehe Ervehe</actor><director>Kristaq Kristaq</director><director>Ibrahim Ibrahim</director><writer>Nexhati Nexhati</writer></credits>
     </programme>
-    <programme channel="12930" id="13555128" start="20261219163000 +0100" stop="20261219180500 +0100">
+    <programme channel="12930" id="13555128" start="20261219163100 +0100" stop="20261219180500 +0100">
         <title lang="">Qyteti i vogël me jetë të madhe</title>
         <sub-title lang=""></sub-title>
         <category lang="">Dokumentar        </category>
@@ -313899,7 +313885,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="12930" id="13555131" start="20261219180500 +0100" stop="20261219182400 +0100">
+    <programme channel="12930" id="13555131" start="20261219180500 +0100" stop="20261219182500 +0100">
         <title lang="">Kokrrat 9</title>
         <sub-title lang="">Serial Komik</sub-title>
         <category lang="">Serial        </category>
@@ -313913,7 +313899,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="12930" id="13555134" start="20261219182400 +0100" stop="20261219190000 +0100">
+    <programme channel="12930" id="13555134" start="20261219182500 +0100" stop="20261219190000 +0100">
         <title lang="">Kokrrat 10</title>
         <sub-title lang="">Serial Komik</sub-title>
         <category lang="">Serial        </category>
@@ -313927,7 +313913,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="12930" id="13555137" start="20261219190000 +0100" stop="20261219200000 +0100">
+    <programme channel="12930" id="13555137" start="20261219190000 +0100" stop="20261219200100 +0100">
         <title lang="">Larg duart nga Shqipëria</title>
         <sub-title lang=""></sub-title>
         <category lang="">Dokumentar        </category>
@@ -313941,7 +313927,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="12930" id="13555140" start="20261219200000 +0100" stop="20261219210000 +0100">
+    <programme channel="12930" id="13555140" start="20261219200100 +0100" stop="20261219210100 +0100">
         <title lang="">Trashëgimia e Kosovës: Mulliri i Bërdynajve</title>
         <sub-title lang="">Dokumentar</sub-title>
         <category lang="">Dokumentar        </category>
@@ -313955,7 +313941,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="12930" id="13555143" start="20261219210000 +0100" stop="20261219223500 +0100">
+    <programme channel="12930" id="13555143" start="20261219210100 +0100" stop="20261219223500 +0100">
         <title lang="">Tingujt e luftës</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -313969,7 +313955,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits><actor>Ndrek Ndrek</actor><actor>Reshat Reshat</actor><actor>Sulejman Sulejman</actor><actor>Antoneta Antoneta</actor><actor>Sokol Sokol</actor><actor>Rubin Rubin</actor><actor>Anila Anila</actor><actor>Sulejman Sulejman</actor><director>Xhanfize Xhanfize</director><writer>Flamur Flamur</writer></credits>
     </programme>
-    <programme channel="12930" id="13555146" start="20261219223500 +0100" stop="20261219231500 +0100">
+    <programme channel="12930" id="13555146" start="20261219223500 +0100" stop="20261219231600 +0100">
         <title lang="">Instalimi i realizmit socialist dhe Sejfulla Maleshova</title>
         <sub-title lang=""></sub-title>
         <category lang="">Dokumentar        </category>
@@ -313983,7 +313969,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="12930" id="13555149" start="20261219231500 +0100" stop="20261220003500 +0100">
+    <programme channel="12930" id="13555149" start="20261219231600 +0100" stop="20261220003600 +0100">
         <title lang="">Thirrja</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -313997,7 +313983,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits><actor>Astrit Astrit</actor><actor>Liri Liri</actor><actor>Ndrek Ndrek</actor><actor>Albert Albert</actor><actor>Nikolin Nikolin</actor><actor>Vangjel Vangjel</actor><actor>Tinka Tinka</actor><actor>Viktor Viktor</actor><director>Fehmi Fehmi</director><writer>Kujtim Kujtim</writer></credits>
     </programme>
-    <programme channel="12930" id="13555152" start="20261220003500 +0100" stop="20261220020500 +0100">
+    <programme channel="12930" id="13555152" start="20261220003600 +0100" stop="20261220020600 +0100">
         <title lang="">Gunat përmbi tela</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -314011,7 +313997,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits><actor>Thimi Thimi</actor><actor>Fatos Fatos</actor><actor>Stavri Stavri</actor><actor>Luftar Luftar</actor><actor>Sulejman Sulejman</actor><actor>Serafin Serafin</actor><actor>Jani Jani</actor><actor>Raimonda Raimonda</actor><director>Muharrem Muharrem</director><writer>Duro Duro</writer></credits>
     </programme>
-    <programme channel="12930" id="13557003" start="20261220020500 +0100" stop="20261220033500 +0100">
+    <programme channel="12930" id="13557003" start="20261220020600 +0100" stop="20261220033600 +0100">
         <title lang="">Gurët e shtëpisë sime</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -314025,7 +314011,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits><actor>Ilirian Ilirian</actor><actor>Roza Roza</actor><actor>Anila Anila</actor><actor>Kastriot Kastriot</actor><actor>Spiro Spiro</actor><actor>Birçe Birçe</actor><actor>Vangjel Vangjel</actor><actor>Bujar Bujar</actor><director>Dhimiter Dhimiter</director><writer>Dhimiter Dhimiter</writer></credits>
     </programme>
-    <programme channel="12930" id="13555155" start="20261220033500 +0100" stop="20261220044500 +0100">
+    <programme channel="12930" id="13555155" start="20261220033600 +0100" stop="20261220044600 +0100">
         <title lang="">Njeriu i mirë</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -314039,7 +314025,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits><actor>Bujar Bujar</actor><actor>Vangjush Vangjush</actor><actor>Eva Eva</actor><actor>Thimi Thimi</actor><actor>Kolë Kolë</actor><actor>Irakli Irakli</actor><actor>Ervehe Ervehe</actor><director>Kristaq Kristaq</director><director>Ibrahim Ibrahim</director><writer>Nexhati Nexhati</writer></credits>
     </programme>
-    <programme channel="12930" id="13555158" start="20261220044500 +0100" stop="20261220064000 +0100">
+    <programme channel="12930" id="13555158" start="20261220044600 +0100" stop="20261220064000 +0100">
         <title lang="">Nga mesi i errësirës</title>
         <sub-title lang=""></sub-title>
         <category lang="">Film        </category>
@@ -314221,7 +314207,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits></credits>
     </programme>
-    <programme channel="12930" id="13568669" start="20261220200000 +0100" stop="20261220210000 +0100">
+    <programme channel="12930" id="13568669" start="20261220200000 +0100" stop="20261220205900 +0100">
         <title lang="">Robert Ndrenika</title>
         <sub-title lang=""></sub-title>
         <category lang="">Dokumentar        </category>
@@ -314235,7 +314221,7 @@ djallëzore.</desc>
             0        </is_adult>
         <credits><director>Namik Namik</director><director>Iva Iva</director></credits>
     </programme>
-    <programme channel="12930" id="13568672" start="20261220210000 +0100" stop="20261220213500 +0100">
+    <programme channel="12930" id="13568672" start="20261220205900 +0100" stop="20261220213500 +0100">
         <title lang="">70 vjet maternitet</title>
         <sub-title lang=""></sub-title>
         <category lang="">Dokumentar        </category>
@@ -542976,7 +542962,7 @@ replaced by their incredible new friend, Putty.</desc>
             0        </is_adult>
         <credits><actor>Aracely Aracely</actor><actor>Jorge Jorge</actor><actor>Christian Christian</actor><actor>Hilda Hilda</actor><actor>Eleftheria Eleftheria</actor><actor>Alexandra Alexandra</actor><actor>Aldo Aldo</actor><actor>Joaquín Joaquín</actor><director>Victor Victor</director><director>Victor Victor</director><writer>Roberto Roberto</writer><writer>Eduardo Eduardo</writer></credits>
     </programme>
-    <programme channel="7489" id="13539980" start="20261218155900 +0100" stop="20261218164500 +0100">
+    <programme channel="7489" id="13539980" start="20261218155900 +0100" stop="20261218170500 +0100">
         <title lang="">Royal Pains</title>
         <sub-title lang=""></sub-title>
         <category lang="">Serial        </category>
@@ -542989,20 +542975,6 @@ replaced by their incredible new friend, Putty.</desc>
         <is_adult>
             0        </is_adult>
         <credits><actor>Reshma Reshma</actor><actor>Brooke Brooke</actor><actor>Campbell Campbell</actor><actor>Jill Jill</actor><actor>Ben Ben</actor><actor>Henry Henry</actor><actor>Rupak Rupak</actor><actor>Dieter Dieter</actor><director>Mark Mark</director><director>Paulo Paulo</director><writer>Andrew Andrew</writer><writer>John John</writer></credits>
-    </programme>
-    <programme channel="7489" id="13539983" start="20261218164500 +0100" stop="20261218170500 +0100">
-        <title lang="">30 Rock</title>
-        <sub-title lang=""></sub-title>
-        <category lang="">Serial        </category>
-        <desc lang="">Fitues i dy Globeve të Arta. Liz Lemon është skenaristja e një shfaqjeje komike. Ndërkohë që përpiqet të shkruajë një shou televiziv të suksesshëm, asaj i duhet të përballet me një bos të ri arrogant dhe një aktor të çmendur...</desc>
-        <icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/image_transform.php/transform/1/epg_program_id/13539983/instance_id/1"></icon>
-        <date>2026</date>
-        <star-rating><value>0</value></star-rating>
-        <rating system="MSO"><value>0+</value><icon src="http://prd-static-digitalb.spectar.tv/rev-1781672941/ratings/MSO/0+.png"></icon></rating>
-        <genres><genre>Komedi</genre><genre>Sport</genre></genres>
-        <is_adult>
-            0        </is_adult>
-        <credits><actor>Tina Tina</actor><actor>Alec Alec</actor><actor>Tracy Tracy</actor><actor>Jack Jack</actor><actor>Jane Jane</actor><actor>Scott Scott</actor><actor>Judah Judah</actor><actor>Keith Keith</actor><director>Don Don</director><director>Beth Beth</director><writer>Tina Tina</writer><writer>Kay Kay</writer></credits>
     </programme>
     <programme channel="7489" id="13539986" start="20261218170500 +0100" stop="20261218173500 +0100">
         <title lang="">30 Rock</title>
